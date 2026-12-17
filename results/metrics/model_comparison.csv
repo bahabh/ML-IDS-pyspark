@@ -1,0 +1,7 @@
+Model,Features,Accuracy,Weighted F1,Attack Precision,Attack Recall,Attack F1
+Random Forest,41,0.9964,0.9964,0.999,0.9933,0.9961
+Random Forest,18,0.997,0.997,0.9988,0.9948,0.9968
+Logistic Regression,41,0.9505,0.9505,0.9513,0.9424,0.9468
+Logistic Regression,18,0.9374,0.9374,0.9393,0.9259,0.9325
+Naive Bayes,41,0.8953,0.8947,0.9312,0.8377,0.882
+Naive Bayes,18,0.8985,0.898,0.9331,0.8433,0.8859

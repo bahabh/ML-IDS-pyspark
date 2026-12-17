@@ -1,0 +1,2 @@
+Model,Features,Folds,Average F1
+Random Forest,18,10,0.9967968753506697
