@@ -116,14 +116,3 @@ jupyter notebook
 Open `notebooks/01_data_exploration.ipynb`.
 
 Make sure the NSL-KDD dataset files are placed in the `data/` directory before running the project.
-
-## Authors
-
-- **Baha Benhassine**
-- **Ramzi Ben Romdhane**
-
-## Reference
-
-Nawaz, M., Tahira, S., Shah, D., Ali, S., & Tahir, M. (2025). *Lightweight machine learning framework for efficient DDoS attack detection in IoT networks.* Scientific Reports, 15, 24961.
-
-https://doi.org/10.1038/s41598-025-10092-0
